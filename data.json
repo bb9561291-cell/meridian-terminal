@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:28:24.652Z",
+  "generated_at": "2026-12-10T22:58:39.609Z",
   "commodities": [
     {
       "altEntry": 3769.92,
@@ -381,7 +381,7 @@
       "altEntry": null,
       "atr": 0.1335,
       "atrPct": 2.42,
-      "chg1d": -1.33,
+      "chg1d": -1.34,
       "chg20d": -12.27,
       "chg5d": -2.02,
       "chg60d": -14.41,
@@ -390,17 +390,17 @@
       "direction": -1,
       "ema20": 5.6807,
       "ema50": 5.9957,
-      "entry": 5.5045,
+      "entry": 5.504,
       "hi20": 6.1855,
       "key": "HG",
       "lastClose": 5.5045,
-      "live": 5.5045,
+      "live": 5.504,
       "lo20": 5.305,
       "name": "Cuivre",
       "note": "Tendance baissière mais prix tendu : privilégier un rebond vers 5.6807, stop au-dessus de 5.6900.",
       "point": 0.0005,
-      "risk": 0.2255,
-      "riskPct": 4.1,
+      "risk": 0.226,
+      "riskPct": 4.11,
       "rsi": 38,
       "score": -0.97,
       "spark": [
@@ -466,9 +466,9 @@
         5.5045
       ],
       "stop": 5.73,
-      "tp1": 5.279,
-      "tp2": 5.0534,
-      "tp3": 4.8279,
+      "tp1": 5.278,
+      "tp2": 5.0519,
+      "tp3": 4.8259,
       "unit": "USD/lb"
     },
     {
