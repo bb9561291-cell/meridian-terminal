@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:46:21.549Z",
+  "generated_at": "2026-12-21T22:58:18.918Z",
   "commodities": [
     {
       "altEntry": null,
@@ -381,7 +381,7 @@
       "altEntry": 5.5141,
       "atr": 0.1237,
       "atrPct": 2.25,
-      "chg1d": 2.14,
+      "chg1d": 2.15,
       "chg20d": 0.39,
       "chg5d": 5.03,
       "chg60d": -17.88,
@@ -390,11 +390,11 @@
       "direction": -1,
       "ema20": 5.5141,
       "ema50": 5.8359,
-      "entry": 5.498,
+      "entry": 5.4985,
       "hi20": 5.7345,
       "key": "HG",
       "lastClose": 5.4985,
-      "live": 5.498,
+      "live": 5.4985,
       "lo20": 5.191,
       "name": "Cuivre",
       "note": "Tendance baissière, entrée au marché avec stop au-dessus du plus haut des 5 dernières séances.",
@@ -465,10 +465,10 @@
         5.383,
         5.4985
       ],
-      "stop": 5.6217,
-      "tp1": 5.3743,
-      "tp2": 5.2506,
-      "tp3": 5.1269,
+      "stop": 5.6222,
+      "tp1": 5.3748,
+      "tp2": 5.2511,
+      "tp3": 5.1274,
       "unit": "USD/lb"
     },
     {
