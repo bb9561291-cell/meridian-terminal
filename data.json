@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:25:21.318Z",
+ "generated_at": "2026-12-25T08:10:28.844Z",
  "commodities": [
   {
    "key": "GC",
@@ -123,7 +123,7 @@
    "altEntry": 43.404,
    "risk": 1.513,
    "riskPct": 3.54,
-   "note": "Tendance baissiÃ¨re, entrÃ©e au marchÃ© avec stop au-dessus du plus haut des 5 derniÃ¨res sÃ©ances.",
+   "note": "Tendance baissière, entrée au marché avec stop au-dessus du plus haut des 5 dernières séances.",
    "hi20": 46.415,
    "lo20": 40.59,
    "spark": [
@@ -191,7 +191,7 @@
   },
   {
    "key": "CL",
-   "name": "PÃ©trole WTI",
+   "name": "Pétrole WTI",
    "unit": "USD/baril",
    "dec": 2,
    "point": 0.01,
@@ -217,7 +217,7 @@
    "altEntry": 82.1,
    "risk": 5.08,
    "riskPct": 6.28,
-   "note": "Tendance baissiÃ¨re, entrÃ©e au marchÃ© avec stop au-dessus du plus haut des 5 derniÃ¨res sÃ©ances.",
+   "note": "Tendance baissière, entrée au marché avec stop au-dessus du plus haut des 5 dernières séances.",
    "hi20": 88.09,
    "lo20": 75.57,
    "spark": [
@@ -285,7 +285,7 @@
   },
   {
    "key": "BZ",
-   "name": "PÃ©trole Brent",
+   "name": "Pétrole Brent",
    "unit": "USD/baril",
    "dec": 2,
    "point": 0.01,
@@ -311,7 +311,7 @@
    "altEntry": 90.83,
    "risk": 6.96,
    "riskPct": 7.89,
-   "note": "Tendance baissiÃ¨re, entrÃ©e au marchÃ© avec stop au-dessus du plus haut des 5 derniÃ¨res sÃ©ances.",
+   "note": "Tendance baissière, entrée au marché avec stop au-dessus du plus haut des 5 dernières séances.",
    "hi20": 98,
    "lo20": 82.6,
    "spark": [
@@ -405,7 +405,7 @@
    "altEntry": null,
    "risk": 0.1046,
    "riskPct": 1.9,
-   "note": "Tendance baissiÃ¨re, entrÃ©e au marchÃ© avec stop au-dessus du plus haut des 5 derniÃ¨res sÃ©ances.",
+   "note": "Tendance baissière, entrée au marché avec stop au-dessus du plus haut des 5 dernières séances.",
    "hi20": 5.6675,
    "lo20": 5.191,
    "spark": [
@@ -499,7 +499,7 @@
    "altEntry": null,
    "risk": 0.195,
    "riskPct": 6.23,
-   "note": "Tendance haussiÃ¨re, entrÃ©e au marchÃ© avec stop sous le plus bas des 5 derniÃ¨res sÃ©ances.",
+   "note": "Tendance haussière, entrée au marché avec stop sous le plus bas des 5 dernières séances.",
    "hi20": 4.1,
    "lo20": 3.351,
    "spark": [
@@ -567,7 +567,7 @@
   },
   {
    "key": "ZW",
-   "name": "BlÃ©",
+   "name": "Blé",
    "unit": "USc/bushel",
    "dec": 2,
    "point": 0.25,
@@ -593,7 +593,7 @@
    "altEntry": 556.23,
    "risk": 15.29,
    "riskPct": 2.78,
-   "note": "Tendance baissiÃ¨re, entrÃ©e au marchÃ© avec stop au-dessus du plus haut des 5 derniÃ¨res sÃ©ances.",
+   "note": "Tendance baissière, entrée au marché avec stop au-dessus du plus haut des 5 dernières séances.",
    "hi20": 578.5,
    "lo20": 528.75,
    "spark": [
@@ -661,7 +661,7 @@
   },
   {
    "key": "ZC",
-   "name": "MaÃ¯s",
+   "name": "Maïs",
    "unit": "USc/bushel",
    "dec": 2,
    "point": 0.25,
